@@ -1,4 +1,4 @@
-## OpenStack Add-oon for Splunk
+## OpenStack Add-on for Splunk
 
 #### Pages:
 * [Installation and Documentation]()
