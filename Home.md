@@ -1,5 +1,11 @@
-## OpenStack Add-on for Splunk
+# OpenStack Add-on for Splunk
 
-#### Pages:
+# v2.0 
+### Supports OpenStack Newton
+* [Installation and Documentation](https://github.com/vikas-sanap/openstack-addon-for-splunk/wiki/Installation-and-Documentation)
+* [Support Information](https://github.com/vikas-sanap/openstack-addon-for-splunk/wiki/Support-Information)
+
+# v1.0 
+### Supports OpenStack Kilo
 * [Installation and Documentation](https://github.com/vikas-sanap/openstack-addon-for-splunk/wiki/Installation-and-Documentation)
 * [Support Information](https://github.com/vikas-sanap/openstack-addon-for-splunk/wiki/Support-Information)
